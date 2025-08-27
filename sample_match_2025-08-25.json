@@ -1,0 +1,304 @@
+{
+  "id": 395376140,
+  "creator_profile_id": 49082,
+  "mapname": "4p_elst_outskirts",
+  "maxplayers": 4,
+  "matchtype_id": 2,
+  "description": "AUTOMATCH",
+  "startgametime": 1756080052,
+  "completiontime": 1756081462,
+  "matchhistoryreportresults": [
+    {
+      "matchhistory_id": 395376140,
+      "profile_id": 49082,
+      "resulttype": 1,
+      "teamid": 0,
+      "race_id": 3,
+      "counters": "{\"abil\":46,\"blost\":2,\"bprod\":16,\"cabil\":2,\"cflags\":0,\"cpearn\":12,\"dmgdone\":11451,\"edeaths\":61,\"ekills\":59,\"erein\":57,\"fuelearn\":517,\"fuelmax\":190,\"fuelspnt\":530,\"gt\":1338,\"ismod\":0,\"manearn\":5105,\"manmax\":986,\"manspnt\":5234,\"munearn\":935,\"munmax\":236,\"munspnt\":795,\"pcap\":18,\"plost\":10,\"popmax\":0,\"precap\":11,\"sqkilled\":6,\"sqlost\":0,\"sqprod\":12,\"svetrank\":2,\"svetxp\":1080,\"upg\":9,\"utypes\":12,\"vabnd\":0,\"vcap\":0,\"version\":3,\"vkill\":2,\"vlost\":0,\"vp0\":460,\"vp1\":226,\"vprod\":3,\"vvetrank\":14,\"vvetxp\":8256,\"wpnpu\":5}",
+      "profile": {
+        "profile_id": 49082,
+        "name": "/steam/76561198084693814",
+        "alias": "jjiscool9",
+        "personal_statgroup_id": 22958,
+        "xp": 18785964,
+        "level": 300,
+        "leaderboardregion_id": 3,
+        "country": "us"
+      }
+    },
+    {
+      "matchhistory_id": 395376140,
+      "profile_id": 6122391,
+      "resulttype": 0,
+      "teamid": 1,
+      "race_id": 0,
+      "counters": "{\"abil\":26,\"blost\":1,\"bprod\":16,\"cabil\":0,\"cflags\":0,\"cpearn\":11,\"dmgdone\":11164,\"edeaths\":48,\"ekills\":50,\"erein\":21,\"fuelearn\":522,\"fuelmax\":120,\"fuelspnt\":515,\"gt\":1338,\"ismod\":0,\"manearn\":5669,\"manmax\":1012,\"manspnt\":5076,\"munearn\":816,\"munmax\":335,\"munspnt\":580,\"pcap\":13,\"plost\":9,\"popmax\":0,\"precap\":13,\"sqkilled\":6,\"sqlost\":6,\"sqprod\":13,\"svetrank\":3,\"svetxp\":3390,\"upg\":7,\"utypes\":7,\"vabnd\":0,\"vcap\":0,\"version\":3,\"vkill\":1,\"vlost\":3,\"vp0\":460,\"vp1\":226,\"vprod\":5,\"vvetrank\":7,\"vvetxp\":4120,\"wpnpu\":0}",
+      "profile": {
+        "profile_id": 6122391,
+        "name": "/steam/76561198104017300",
+        "alias": "Assassin",
+        "personal_statgroup_id": 9159084,
+        "xp": 18785964,
+        "level": 300,
+        "leaderboardregion_id": 2,
+        "country": "lb"
+      }
+    },
+    {
+      "matchhistory_id": 395376140,
+      "profile_id": 809631,
+      "resulttype": 1,
+      "teamid": 0,
+      "race_id": 4,
+      "counters": "{\"abil\":60,\"blost\":2,\"bprod\":14,\"cabil\":4,\"cflags\":0,\"cpearn\":12,\"dmgdone\":13733,\"edeaths\":48,\"ekills\":65,\"erein\":27,\"fuelearn\":537,\"fuelmax\":197,\"fuelspnt\":490,\"gt\":1338,\"ismod\":0,\"manearn\":5217,\"manmax\":752,\"manspnt\":5309,\"munearn\":965,\"munmax\":244,\"munspnt\":760,\"pcap\":17,\"plost\":14,\"popmax\":0,\"precap\":10,\"sqkilled\":7,\"sqlost\":8,\"sqprod\":14,\"svetrank\":3,\"svetxp\":2160,\"upg\":7,\"utypes\":12,\"vabnd\":0,\"vcap\":0,\"version\":3,\"vkill\":4,\"vlost\":1,\"vp0\":460,\"vp1\":226,\"vprod\":3,\"vvetrank\":9,\"vvetxp\":4980,\"wpnpu\":4}",
+      "profile": {
+        "profile_id": 809631,
+        "name": "/steam/76561198044347991",
+        "alias": "khoa",
+        "personal_statgroup_id": 805731,
+        "xp": 18785964,
+        "level": 300,
+        "leaderboardregion_id": 3,
+        "country": "us"
+      }
+    },
+    {
+      "matchhistory_id": 395376140,
+      "profile_id": 4850317,
+      "resulttype": 0,
+      "teamid": 1,
+      "race_id": 2,
+      "counters": "{\"abil\":36,\"blost\":4,\"bprod\":17,\"cabil\":4,\"cflags\":0,\"cpearn\":13,\"dmgdone\":9467,\"edeaths\":83,\"ekills\":55,\"erein\":44,\"fuelearn\":522,\"fuelmax\":237,\"fuelspnt\":300,\"gt\":1338,\"ismod\":0,\"manearn\":5620,\"manmax\":771,\"manspnt\":5365,\"munearn\":816,\"munmax\":153,\"munspnt\":725,\"pcap\":13,\"plost\":12,\"popmax\":0,\"precap\":11,\"sqkilled\":0,\"sqlost\":8,\"sqprod\":15,\"svetrank\":0,\"svetxp\":0,\"upg\":6,\"utypes\":11,\"vabnd\":0,\"vcap\":0,\"version\":3,\"vkill\":0,\"vlost\":3,\"vp0\":460,\"vp1\":226,\"vprod\":6,\"vvetrank\":11,\"vvetxp\":6480,\"wpnpu\":4}",
+      "profile": {
+        "profile_id": 4850317,
+        "name": "/steam/76561199129382103",
+        "alias": "Entegham-e-Seft",
+        "personal_statgroup_id": 7275808,
+        "xp": 9072880,
+        "level": 174,
+        "leaderboardregion_id": 4,
+        "country": "ar"
+      }
+    }
+  ],
+  "matchhistoryitems": [
+    {
+      "profile_id": 49082,
+      "iteminstance_id": 7370863,
+      "itemdefinition_id": 186415,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 49082,
+      "iteminstance_id": 7370871,
+      "itemdefinition_id": 186413,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 49082,
+      "iteminstance_id": 299668454,
+      "itemdefinition_id": 261335,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 49082,
+      "iteminstance_id": 172030118,
+      "itemdefinition_id": 387931,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 49082,
+      "iteminstance_id": 227028645,
+      "itemdefinition_id": 259099,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 49082,
+      "iteminstance_id": 264824373,
+      "itemdefinition_id": 260923,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 809631,
+      "iteminstance_id": 158237104,
+      "itemdefinition_id": 450075,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 809631,
+      "iteminstance_id": 197057075,
+      "itemdefinition_id": 450554,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 809631,
+      "iteminstance_id": 343440716,
+      "itemdefinition_id": 452455,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 809631,
+      "iteminstance_id": 158237106,
+      "itemdefinition_id": 450206,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 809631,
+      "iteminstance_id": 171769245,
+      "itemdefinition_id": 450224,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 809631,
+      "iteminstance_id": 171789001,
+      "itemdefinition_id": 450205,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 4850317,
+      "iteminstance_id": 430008919,
+      "itemdefinition_id": 186419,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 4850317,
+      "iteminstance_id": 430008920,
+      "itemdefinition_id": 186418,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 4850317,
+      "iteminstance_id": 430144359,
+      "itemdefinition_id": 259929,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 4850317,
+      "iteminstance_id": 431796964,
+      "itemdefinition_id": 259230,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 4850317,
+      "iteminstance_id": 497219746,
+      "itemdefinition_id": 259861,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 4850317,
+      "iteminstance_id": 511746492,
+      "itemdefinition_id": 388307,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 6122391,
+      "iteminstance_id": 526340708,
+      "itemdefinition_id": 6117,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 6122391,
+      "iteminstance_id": 538198657,
+      "itemdefinition_id": 5929,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 6122391,
+      "iteminstance_id": 589372981,
+      "itemdefinition_id": 5568,
+      "itemlocation_id": 3
+    },
+    {
+      "profile_id": 6122391,
+      "iteminstance_id": 526442899,
+      "itemdefinition_id": 5815,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 6122391,
+      "iteminstance_id": 526832520,
+      "itemdefinition_id": 387938,
+      "itemlocation_id": 4
+    },
+    {
+      "profile_id": 6122391,
+      "iteminstance_id": 559346612,
+      "itemdefinition_id": 5779,
+      "itemlocation_id": 4
+    }
+  ],
+  "matchhistorymember": [
+    {
+      "matchhistory_id": 395376140,
+      "profile_id": 49082,
+      "race_id": 3,
+      "statgroup_id": 22958,
+      "teamid": 0,
+      "wins": 124,
+      "losses": 134,
+      "streak": 3,
+      "arbitration": 1,
+      "outcome": 1,
+      "oldrating": 1044,
+      "newrating": 1056,
+      "reporttype": 1
+    },
+    {
+      "matchhistory_id": 395376140,
+      "profile_id": 809631,
+      "race_id": 4,
+      "statgroup_id": 805731,
+      "teamid": 0,
+      "wins": 280,
+      "losses": 292,
+      "streak": 1,
+      "arbitration": 1,
+      "outcome": 1,
+      "oldrating": 1229,
+      "newrating": 1241,
+      "reporttype": 1
+    },
+    {
+      "matchhistory_id": 395376140,
+      "profile_id": 6122391,
+      "race_id": 0,
+      "statgroup_id": 9159084,
+      "teamid": 1,
+      "wins": 612,
+      "losses": 606,
+      "streak": -4,
+      "arbitration": 2,
+      "outcome": 0,
+      "oldrating": 1142,
+      "newrating": 1130,
+      "reporttype": 3
+    },
+    {
+      "matchhistory_id": 395376140,
+      "profile_id": 4850317,
+      "race_id": 2,
+      "statgroup_id": 7275808,
+      "teamid": 1,
+      "wins": 6,
+      "losses": 7,
+      "streak": -1,
+      "arbitration": 1,
+      "outcome": 0,
+      "oldrating": 973,
+      "newrating": 951,
+      "reporttype": 1
+    }
+  ],
+  "profile_ids": [
+    49082,
+    6122391,
+    809631,
+    4850317
+  ],
+  "steam_ids": [
+    "76561198084693814",
+    "76561198104017300",
+    "76561198044347991",
+    "76561199129382103"
+  ]
+}
